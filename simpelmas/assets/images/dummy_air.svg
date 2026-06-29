@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#g)"/>
+<path d="M0 300 Q150 270 300 300 T600 300 V400 H0 Z" fill="rgba(255,255,255,.25)"/><path d="M0 330 Q150 300 300 330 T600 330 V400 H0 Z" fill="rgba(255,255,255,.18)"/>
+<text x="300" y="385" text-anchor="middle" fill="rgba(255,255,255,.85)" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700">Saluran Air · SIMPEL MAS</text>
+</svg>

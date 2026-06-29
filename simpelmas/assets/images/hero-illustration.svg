@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" fill="none">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="blu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0b1f4d" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- big phone / dashboard card -->
+  <g filter="url(#sh)">
+    <rect x="150" y="60" width="240" height="340" rx="28" fill="url(#card)"/>
+    <rect x="150" y="60" width="240" height="70" rx="28" fill="url(#blu)"/>
+    <rect x="150" y="100" width="240" height="30" fill="url(#blu)"/>
+    <circle cx="180" cy="95" r="14" fill="#fff" opacity=".9"/>
+    <rect x="205" y="83" width="90" height="9" rx="4" fill="#fff" opacity=".9"/>
+    <rect x="205" y="98" width="60" height="7" rx="3" fill="#fff" opacity=".6"/>
+
+    <!-- stat rows -->
+    <rect x="172" y="150" width="90" height="56" rx="12" fill="#dbeafe"/>
+    <rect x="278" y="150" width="90" height="56" rx="12" fill="#cffafe"/>
+    <rect x="184" y="162" width="40" height="14" rx="4" fill="#2563eb"/>
+    <rect x="184" y="184" width="60" height="8" rx="4" fill="#93c5fd"/>
+    <rect x="290" y="162" width="40" height="14" rx="4" fill="#06b6d4"/>
+    <rect x="290" y="184" width="60" height="8" rx="4" fill="#67e8f9"/>
+
+    <!-- list items -->
+    <g>
+      <rect x="172" y="224" width="196" height="40" rx="10" fill="#f1f5f9"/>
+      <circle cx="192" cy="244" r="11" fill="#10b981"/>
+      <rect x="212" y="236" width="100" height="8" rx="4" fill="#cbd5e1"/>
+      <rect x="212" y="250" width="70" height="6" rx="3" fill="#e2e8f0"/>
+
+      <rect x="172" y="272" width="196" height="40" rx="10" fill="#f1f5f9"/>
+      <circle cx="192" cy="292" r="11" fill="#f59e0b"/>
+      <rect x="212" y="284" width="120" height="8" rx="4" fill="#cbd5e1"/>
+      <rect x="212" y="298" width="60" height="6" rx="3" fill="#e2e8f0"/>
+
+      <rect x="172" y="320" width="196" height="40" rx="10" fill="#f1f5f9"/>
+      <circle cx="192" cy="340" r="11" fill="#2563eb"/>
+      <rect x="212" y="332" width="90" height="8" rx="4" fill="#cbd5e1"/>
+      <rect x="212" y="346" width="80" height="6" rx="3" fill="#e2e8f0"/>
+    </g>
+  </g>
+
+  <!-- person left -->
+  <g filter="url(#sh)">
+    <circle cx="90" cy="250" r="34" fill="#1d4ed8"/>
+    <circle cx="90" cy="238" r="14" fill="#bfdbfe"/>
+    <path d="M62 290 q28 -34 56 0 z" fill="#bfdbfe"/>
+  </g>
+  <!-- person right -->
+  <g filter="url(#sh)">
+    <circle cx="440" cy="300" r="30" fill="#06b6d4"/>
+    <circle cx="440" cy="290" r="12" fill="#cffafe"/>
+    <path d="M416 336 q24 -30 48 0 z" fill="#cffafe"/>
+  </g>
+
+  <!-- floating chat bubbles -->
+  <g filter="url(#sh)">
+    <rect x="60" y="120" width="120" height="46" rx="14" fill="#fff"/>
+    <rect x="76" y="134" width="70" height="8" rx="4" fill="#2563eb"/>
+    <rect x="76" y="148" width="50" height="6" rx="3" fill="#93c5fd"/>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="360" y="150" width="120" height="46" rx="14" fill="#fff"/>
+    <circle cx="382" cy="173" r="10" fill="#10b981"/>
+    <rect x="398" y="166" width="68" height="8" rx="4" fill="#86efac"/>
+    <rect x="398" y="180" width="44" height="6" rx="3" fill="#bbf7d0"/>
+  </g>
+
+  <!-- check badge -->
+  <g filter="url(#sh)">
+    <circle cx="400" cy="80" r="26" fill="url(#blu)"/>
+    <path d="M388 80 l9 9 l16 -18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
